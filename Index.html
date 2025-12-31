@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🕉️ Tirumala Tirupati - Lord Venkateshwara's Divine Realm</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #8B0000;
+            --secondary: #FFD700;
+            --accent: #FF6B35;
+            --dark: #1a0000;
+            --light: #FFF9E6;
+            --gradient: linear-gradient(135deg, #8B0000 0%, #FF6B35 100%);
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow-x: hidden;
+            background: var(--light);
+            color: #333;
+        }
+
+        /* Vaikunta Ekadashi Special Header */
+        .special-header {
+            background: linear-gradient(135deg, #4A0E4E 0%, #8B0000 50%, #FFD700 100%);
+            color: white;
+            padding: 15px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            animation: gradientShift 5s ease infinite;
+        }
+
+        @keyframes gradientShift {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        .special-header::before {
+            content: '✨';
+            position: absolute;
+            font-size: 30px;
+            animation: sparkle 2s ease-in-out infinite;
+            left: 10%;
+        }
+
+        .special-header::after {
+            content: '✨';
+            position: absolute;
+            font-size: 30px;
+            animation: sparkle 2s ease-in-out infinite 1s;
+            right: 10%;
+        }
+
+        @keyframes sparkle {
+            0%, 100% { opacity: 0; transform: scale(0.5); }
+            50% { opacity: 1; transform: scale(1.2); }
+        }
+
+        .special-header h2 {
+            font-size: 1.5rem;
+            margin-bottom: 5px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .special-header p {
+            font-size: 0.9rem;
+            opacity: 0.95;
+        }
+
+        /* Navigation */
+        nav {
+            background: var(--dark);
+            padding: 15px 5%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            color: var(--secondary);
+            font-weight: bold;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--secondary);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><rect fill="%238B0000" width="1200" height="800"/><path fill="%23FFD700" opacity="0.1" d="M0 400 Q300 200 600 400 T1200 400 V800 H0 Z"/></svg>');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+
+        .hero-content {
+            z-index: 10;
+            padding: 20px;
+            animation: fadeInUp 1s ease;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.5);
+            animation: textGlow 2s ease-in-out infinite;
+        }
+
+        @keyframes textGlow {
+            0%, 100% { text-shadow: 3px 3px 6px rgba(0,0,0,0.5), 0 0 20px rgba(255,215,0,0.3); }
+            50% { text-shadow: 3px 3px 6px rgba(0,0,0,0.5), 0 0 40px rgba(255,215,0,0.6); }
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 40px;
+            opacity: 0.95;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 15px 30px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: var(--gradient);
+            color: white;
+            box-shadow: 0 5px 15px rgba(139,0,0,0.4);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(139,0,0,0.6);
+        }
+
+        .btn-secondary {
+            background: rgba(255,255,255,0.2);
+            color: white;
+            backdrop-filter: blur(10px);
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            background: white;
+            color: var(--primary);
+        }
+
+        /* Section Styles */
+        section {
+            padding: 80px 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 100px;
+            height: 4px;
+            background: var(--gradient);
+            margin: 20px auto;
+            border-radius: 2px;
+        }
+
+        /* Grid Cards */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(139,0,0,0.3);
+        }
+
+        .card-image {
+            height: 200px;
+            background: var(--gradient);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+        }
+
+        .card-content {
+            padding: 25px;
+        }
+
+        .card-title {
+            font-size: 1.3rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        .card-text {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        /* Pilgrimage Planner */
+        .planner {
+            background: linear-gradient(135deg, rgba(139,0,0,0.05), rgba(255,107,53,0.05));
+            border-radius: 20px;
+            padding: 50px;
+            margin-top: 50px;
+        }
+
+        .planner-form {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group label {
+            margin-bottom: 10px;
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        .form-group select,
+        .form-group input {
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .form-group select:focus,
+        .form-group input:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+
+        /* Temple Map */
+        .temple-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .temple-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+            border-left: 5px solid var(--primary);
+        }
+
+        .temple-card:hover {
+            transform: translateX(10px);
+            box-shadow: 0 8px 30px rgba(139,0,0,0.2);
+        }
+
+        .temple-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        /* App Features */
+        .app-features {
+            background: var(--dark);
+            color: white;
+            border-radius: 20px;
+            padding: 60px 40px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .app-mockup {
+            height: 500px;
+            background: linear-gradient(135deg, var(--secondary), var(--accent));
+            border-radius: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+        }
+
+        .feature-list {
+            list-style: none;
+        }
+
+        .feature-list li {
+            padding: 15px 0;
+            font-size: 1.1rem;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .feature-list li::before {
+            content: '✓ ';
+            color: var(--secondary);
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        /* Testimonials */
+        .testimonial {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            margin: 20px 0;
+            border-left: 5px solid var(--secondary);
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+
+        .testimonial-author {
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        /* Shop Section */
+        .shop-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+        }
+
+        .product-card:hover {
+            transform: scale(1.05);
+        }
+
+        .product-image {
+            height: 200px;
+            background: var(--gradient);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+        }
+
+        .product-info {
+            padding: 20px;
+        }
+
+        .product-name {
+            font-size: 1.2rem;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        .product-price {
+            font-size: 1.5rem;
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 60px 5%;
+            margin-top: 80px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            max-width: 1400px;
+            margin: 0 auto 40px;
+        }
+
+        .footer-section h3 {
+            color: var(--secondary);
+            margin-bottom: 20px;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-section a {
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: var(--secondary);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        /* Sticky Footer CTAs */
+        .sticky-footer {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(26,0,0,0.95);
+            backdrop-filter: blur(10px);
+            padding: 15px 5%;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            z-index: 999;
+            box-shadow: 0 -5px 20px rgba(0,0,0,0.3);
+        }
+
+        .sticky-btn {
+            padding: 10px 20px;
+            background: var(--gradient);
+            color: white;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            transition: all 0.3s;
+        }
+
+        .sticky-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255,215,0,0.4);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero p {
+                font-size: 1.2rem;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .app-features {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .special-header h2 {
+                font-size: 1.2rem;
+            }
+
+            .planner {
+                padding: 30px 20px;
+            }
+        }
+
+        /* Scroll Animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <!-- Vaikunta Ekadashi Special Header -->
+    <div class="special-header">
+        <h2>🙏 Vaikunta Ekadashi Special - Swarga Vaasal Open 🙏</h2>
+        <p>Join millions in divine darshan | Book your slots now | Limited availability</p>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">🕉️ Tirumala Digital</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#explore">Explore</a></li>
+                <li><a href="#plan">Plan Visit</a></li>
+                <li><a href="#temples">Temples</a></li>
+                <li><a href="#shop">Shop</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>🌄 Sri Venkateshwara Swamy</h1>
+            <p>The Lord of Seven Hills - A Sacred Journey That Transcends Lifetimes</p>
+            <div class="cta-buttons">
+                <a href="#" class="btn btn-primary">🎟️ Book Darshan Online</a>
+                <a href="#" class="btn btn-secondary">📹 Watch Live Darshan</a>
+                <a href="#" class="btn btn-secondary">🧭 Virtual Temple Tour</a>
+                <a href="#" class="btn btn-secondary">📱 Download App</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="explore">
+        <h2 class="section-title">🌟 Experience the Power of Tirumala</h2>
+        <div class="grid">
+            <div class="card fade-in">
+                <div class="card-image">🛕</div>
+                <div class="card-content">
+                    <h3 class="card-title">Lord Venkateshwara Temple</h3>
+                    <p class="card-text">World's richest and most visited spiritual abode. Experience the divine presence of Lord Balaji in his eternal sanctuary atop the seven hills.</p>
+                    <a href="#" class="btn btn-primary">🔍 Explore Temple</a>
+                </div>
+            </div>
+
+            <div class="card fade-in">
+                <div class="card-image">🪔</div>
+                <div class="card-content">
+                    <h3 class="card-title">Archana, Seva & Utsavams</h3>
+                    <p class="card-text">Witness daily rituals and the grand Brahmotsavam festival. Participate in sacred sevas and receive divine blessings from centuries-old traditions.</p>
+                    <a href="#" class="btn btn-primary">📅 Book Seva</a>
+                </div>
+            </div>
+
+            <div class="card fade-in">
+                <div class="card-image">📿</div>
+                <div class="card-content">
+                    <h3 class="card-title">Laddu Prasadam</h3>
+                    <p class="card-text">Sacred Naivedyam, now available for delivery across India. The world-famous Tirupati laddu, blessed by the Lord, delivered to your doorstep.</p>
+                    <a href="#" class="btn btn-primary">🛒 Order Online</a>
+                </div>
+            </div>
+
+            <div class="card fade-in">
+                <div class="card-image">🐒</div>
+                <div class="card-content">
+                    <h3 class="card-title">Akasa Ganga & Papavinasam</h3>
+                    <p class="card-text">Holy waterfalls for spiritual purification. Natural springs believed to wash away sins and grant moksha to devoted souls.</p>
+                    <a href="#" class="btn btn-primary">📍 Visit Location</a>
+                </div>
+            </div>
+
+            <div class="card fade-in">
+                <div class="card-image">🧘</div>
+                <div class="card-content">
+                    <h3 class="card-title">Japali Teertham</h3>
+                    <p class="card-text">Hanuman's sacred meditation site. A tranquil spot where devotees connect with divine energy in the footsteps of Lord Hanuman.</p>
+                    <a href="#" class="btn btn-primary">🗺️ Get Directions</a>
+                </div>
+            </div>
+
+            <div class="card fade-in">
+                <div class="card-image">🎵</div>
+                <div class="card-content">
+                    <h3 class="card-title">Annamacharya Kirtanas</h3>
+                    <p class="card-text">Musical soul of Tirumala. Immerse in the divine compositions that have echoed through these hills for centuries.</p>
+                    <a href="#" class="btn btn-primary">🎧 Listen Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pilgrimage Planner -->
+    <section id="plan">
+        <h2 class="section-title">📅 Plan Your Divine Journey</h2>
+        <div class="planner fade-in">
+            <h3 style="text-align: center; color: var(--primary); margin-bottom: 30px;">Smart Itinerary Builder</h3>
+            <form class="planner-form">
+                <div class="form-group">
+                    <label>📍 Select Region</label>
+                    <select>
+                        <option>Tirumala</option>
+                        <option>Tirupati</option>
+                        <option>120 KM Spiritual Circuit</option>
+                        <option>Complete Experience</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>🎯 Journey Theme</label>
+                    <select>
+                        <option>Devotional</option>
+                        <option>Family Pilgrimage</option>
+                        <option>Adventure + Spiritual</option>
+                        <option>Seva-Based</option>
+                        <option>Wellness Retreat</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>⏱️ Duration</label>
+                    <select>
+                        <option>1 Day</option>
+                        <option>2 Days</option>
+                        <option>3 Days</option>
+                        <option>5 Days</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>🗣️ Language</label>
+                    <select>
+                        <option>English</option>
+                        <option>Telugu</option>
+                        <option>Hindi</option>
+                        <option>Tamil</option>
+                        <option>Kannada</option>
+                    </select>
+                </div>
+            </form>
+            <div style="text-align: center;">
+                <button class="btn btn-primary" style="font-size: 1.2rem; padding: 18px 40px;">✨ Generate My Itinerary</button>
+            </div>
+
+            <div class="card" style="margin-top: 40px;">
+                <div class="card-content">
+                    <h3 class="card-title">📦 Featured Package</h3>
+                    <h4 style="color: var(--accent); margin: 15px 0;">Balaji Darshan + Kalahasti + Padalu Trek</h4>
+                    <p class="card-text">3 Days | 7 Sacred Sites | AC Travel, Expert Guide, Meals Included</p>
+                    <p style="color: #666; margin: 15px 0;">✓ Early morning VIP Darshan ✓ Guided temple tours ✓ Comfortable accommodation</p>
+                    <button class="btn btn-primary">🛒 Book This Package - ₹12,999</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Divine Circuit Temples -->
+    <section id="temples">
+        <h2 class="section-title">🗺️ Divine Sites Within 120 KM</h2>
+        <p style="text-align: center; color: #666; margin-bottom: 40px; font-size: 1.2rem;">Every temple here echoes the Lord's presence</p>
+        
+        <div class="temple-grid">
+            <div class="temple-card fade-in">
+                <div class="temple-icon">🔱</div>
+                <h3 style="color: var(--primary); margin-bottom: 10px;">Sri Kalahasti Temple</h3>
+                <p style="color: #666;">Rahu-Ketu Kshetra, Wind Element Panchabhoota Lingam. Ancient Shiva temple renowned for its Vayu Linga.</p>
+                <button class="btn btn-primary" style="margin-top: 15px; font-size: 0.9rem;">📍 Add to Journey</button>
+            </div>
+
+            <div class="temple-card fade-in">
+                <div class="temple-icon">🕍</div>
+                <h3 style="color: var(--primary); margin-bottom: 10px;">Kanipakam Vinayaka</h3>
+                <p style="color: #666;">Self-manifested Lord Ganesha. A miraculous idol that continues to grow in size over centuries.</p>
+                <button class="btn btn-primary" style="margin-top: 15px; font-size: 0.9rem;">📍 Add to Journey</button>
+            </div>
+
+            <div class="temple-card fade-in">
+                <div class="temple-icon">🛕</div>
+                <h3 style="color: var(--primary); margin-bottom: 10px;">Govindaraja Swamy</h3>
+                <p style="color: #666;">Lord Vishnu in Anantha Shayana (reclining form) in the heart of Tirupati town.</p>
+                <button class="btn btn-primary" style="margin-top: 15px; font-size: 0.9rem;">📍 Add to Journey</button>
+            </div>
+
+            <div class="temple-card fade-in">
+                <div class="temple-icon">🌉</div>
+                <h3 style="color: var(--primary); margin-bottom: 10px;">Kapila Theertham</h3>
+                <p style="color: #666;">Sacred Shiva temple beneath the Tirumala waterfalls. Place where sage Kapila meditated.</p>
+                <button class="btn btn-primary" style="margin-top: 15px; font-size: 0.9rem;">📍 Add to Journey</button>
+            </div>
+
+            <div class="temple-card fade-in">
+                <div class="temple-icon">🌳</div>
+                <h3 style="color: var(--primary); margin-bottom: 10px;">Talakona Waterfall</h3>
+                <p style="color: #666;">Nature meets spirituality. Siddheswara Temple amidst stunning natural beauty.</p>
+                <button class="btn btn-primary" style="margin-top: 15px; font-size: 0.9rem;">📍 Add to Journey</button>
+            </div>
+
+            <div class="temple-card fade-in">
+                <div class="temple-icon">🛕</div>
+                <h3 style="color: var(--primary); margin-bottom: 10px;">Chandragiri Fort</h3>
+                <p style="color: #666;">Historical fort and Raja Mahal. Perfect blend of devotional and historical tourism.</p>
+                <button class="btn btn-primary" style="margin-top: 15px; font-size: 0.9rem;">📍 Add to Journey</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Features -->
+    <section>
+        <h2 class="section-title">📲 Digital Devotion at Your Fingertips</h2>
+        <div class="app-features fade-in">
+            <div>
+                <h3 style="color: var(--secondary); font-size: 2rem; margin-bottom: 30px;">Tirumala Bhakti Super App</h3>
+                <ul class="feature-list">
+                    <li>📹 Live HD Darshan Stream - Watch from anywhere, anytime</li>
+                    <li>🧭 Smart Queue Navigator with AI crowd prediction</li>
+                    <li>📅 Seva Calendar with instant booking & reminders</li>
+                    <li>🎵 Annamacharya Audio Library in 8 languages</li>
+                    <li>🛍️ Temple eBazaar - Prasadam & sacred items delivery</li>
+                    <li>🛕 3D Virtual Temple Walkthrough with voice guide</li>
+                    <li>🔔 Personalized prayer reminders & festival alerts</li>
+                    <li>📖 Digital scripture library & daily devotional content</li>
+                </ul>
+                <div style="margin-top: 30px;">
+                    <button class="btn btn-primary" style="margin-right: 15px;">📲 Download Android</button>
+                    <button class="btn btn-secondary">🍏 iOS Coming Soon</button>
+                </div>
+            </div>
+            <div class="app-mockup">
+                📱
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section>
+        <h2 class="section-title">💬 Voices of Devotion</h2>
+        <p style="text-align: center; color: #666; margin-bottom: 40px; font-size: 1.1rem;">Real experiences from devotees around the world</p>
+        
+        <div class="testimonial fade-in">
+            <p class="testimonial-text">"Even the queue was a blessing — we sang bhajans for 4 hours and forgot all tiredness. The moment we saw Lord Balaji, tears of joy flowed automatically. This is not just a temple visit; it's a life-changing spiritual experience."</p>
+            <p class="testimonial-author">— Rajeshwari, Singapore 🇸🇬</p>
+        </div>
+
+        <div class="testimonial fade-in">
+            <p class="testimonial-text">"Booking through the digital platform made our entire pilgrimage so smooth. From darshan slots to prasadam delivery to our hotel, everything was seamless. Technology truly serving devotion!"</p>
+            <p class="testimonial-author">— Ramesh Kumar, Mumbai 🇮🇳</p>
+        </div>
+
+        <div class="testimonial fade-in">
+            <p class="testimonial-text">"The virtual darshan feature allowed my 90-year-old grandmother to have Lord Balaji's darshan from home. She cried with happiness. Thank you for making this possible."</p>
+            <p class="testimonial-author">— Priya Sharma, Toronto 🇨🇦</p>
+        </div>
+
+        <div style="text-align: center; margin-top: 40px;">
+            <button class="btn btn-primary">📸 Share Your Story</button>
+            <button class="btn btn-secondary" style="margin-left: 15px;">🎥 View All Stories</button>
+        </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section id="shop">
+        <h2 class="section-title">🛒 Tirumala eBazaar - Sacred Commerce</h2>
+        <p style="text-align: center; color: #666; margin-bottom: 40px; font-size: 1.1rem;">From Temple to Your Home - Supporting Local Artisans</p>
+        
+        <div class="shop-grid">
+            <div class="product-card fade-in">
+                <div class="product-image">🎁</div>
+                <div class="product-info">
+                    <h3 class="product-name">Tirupati Laddu Prasadam</h3>
+                    <p style="color: #666; margin: 10px 0;">Authentic temple prasadam</p>
+                    <p class="product-price">₹50</p>
+                    <button class="btn btn-primary" style="width: 100%; margin-top: 10px;">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card fade-in">
+                <div class="product-image">👗</div>
+                <div class="product-info">
+                    <h3 class="product-name">Handwoven Panchalu</h3>
+                    <p style="color: #666; margin: 10px 0;">Traditional silk dhoti</p>
+                    <p class="product-price">₹2,999</p>
+                    <button class="btn btn-primary" style="width: 100%; margin-top: 10px;">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card fade-in">
+                <div class="product-image">🕉️</div>
+                <div class="product-info">
+                    <h3 class="product-name">Sandalwood Balaji Idol</h3>
+                    <p style="color: #666; margin: 10px 0;">Handcrafted masterpiece</p>
+                    <p class="product-price">₹5,499</p>
+                    <button class="btn btn-primary" style="width: 100%; margin-top: 10px;">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card fade-in">
+                <div class="product-image">🔥</div>
+                <div class="product-info">
+                    <h3 class="product-name">Temple Camphor & Ghee</h3>
+                    <p style="color: #666; margin: 10px 0;">Pure pooja essentials</p>
+                    <p class="product-price">₹399</p>
+                    <button class="btn btn-primary" style="width: 100%; margin-top: 10px;">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card fade-in">
+                <div class="product-image">📿</div>
+                <div class="product-info">
+                    <h3 class="product-name">Rudraksha Mala</h3>
+                    <p style="color: #666; margin: 10px 0;">Energized prayer beads</p>
+                    <p class="product-price">₹1,299</p>
+                    <button class="btn btn-primary" style="width: 100%; margin-top: 10px;">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card fade-in">
+                <div class="product-image">🌿</div>
+                <div class="product-info">
+                    <h3 class="product-name">Ayurvedic Products</h3>
+                    <p style="color: #666; margin: 10px 0;">From Tirumala forests</p>
+                    <p class="product-price">₹799</p>
+                    <button class="btn btn-primary" style="width: 100%; margin-top: 10px;">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 50px;">
+            <button class="btn btn-primary" style="font-size: 1.1rem; padding: 15px 35px;">🛍️ Explore Full Bazaar</button>
+            <button class="btn btn-secondary" style="font-size: 1.1rem; padding: 15px 35px; margin-left: 15px;">🤝 Become a Vendor</button>
+        </div>
+    </section>
+
+    <!-- Wellness & Seva -->
+    <section style="background: linear-gradient(135deg, rgba(139,0,0,0.05), rgba(255,107,53,0.05)); border-radius: 20px; padding: 60px 40px;">
+        <h2 class="section-title">🧘 Wellness, Seva & Sacred Living</h2>
+        <p style="text-align: center; color: #666; margin-bottom: 40px; font-size: 1.1rem;">Combine Spirituality + Service + Healing</p>
+        
+        <div class="grid">
+            <div class="card fade-in">
+                <div class="card-image">🧘‍♀️</div>
+                <div class="card-content">
+                    <h3 class="card-title">Yoga & Meditation Retreats</h3>
+                    <p class="card-text">Daily drop-in classes and residential programs. Find inner peace in the shadow of the divine hills.</p>
+                    <button class="btn btn-primary">🧘 Join Retreat</button>
+                </div>
+            </div>
+
+            <div class="card fade-in">
+                <div class="card-image">🌿</div>
+                <div class="card-content">
+                    <h3 class="card-title">Ayurveda & Panchakarma</h3>
+                    <p class="card-text">Traditional healing therapies near Tirupati Hills. Certified practitioners, authentic treatments.</p>
+                    <button class="btn btn-primary">💚 Book Session</button>
+                </div>
+            </div>
+
+            <div class="card fade-in">
+                <div class="card-image">🙏</div>
+                <div class="card-content">
+                    <h3 class="card-title">Seva Opportunities</h3>
+                    <p class="card-text">Annadanam, queue management, hospital support, garden volunteering. Serve the Lord through service.</p>
+                    <button class="btn btn-primary">🙏 Seva Signup</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coming Soon -->
+    <section>
+        <h2 class="section-title">🔮 Coming Soon - Next-Gen Experiences</h2>
+        <div class="grid">
+            <div class="card fade-in" style="border: 3px solid var(--secondary);">
+                <div class="card-image">🤖</div>
+                <div class="card-content">
+                    <h3 class="card-title">AI Darshan Planner</h3>
+                    <p class="card-text">Smart slot recommendations based on crowd prediction, weather, and your preferences.</p>
+                </div>
+            </div>
+
+            <div class="card fade-in" style="border: 3px solid var(--secondary);">
+                <div class="card-image">🌐</div>
+                <div class="card-content">
+                    <h3 class="card-title">Global Devotee Map</h3>
+                    <p class="card-text">Connect with Balaji devotees worldwide. Share experiences and coordinate pilgrimages.</p>
+                </div>
+            </div>
+
+            <div class="card fade-in" style="border: 3px solid var(--secondary);">
+                <div class="card-image">🕶️</div>
+                <div class="card-content">
+                    <h3 class="card-title">VR Temple Walkthrough</h3>
+                    <p class="card-text">Immersive 3D guided tours with bhajan mode. Experience darshan in virtual reality.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>🕉️ About</h3>
+                <p style="color: rgba(255,255,255,0.8); line-height: 1.8;">Tirumala Digital Experience - A sacred digital gateway connecting millions to Lord Venkateshwara's divine realm.</p>
+                <p style="color: var(--secondary); margin-top: 20px; font-weight: bold;">Built by AEITY Systems</p>
+                <p style="color: rgba(255,255,255,0.7);">By Sivakumar G, CEO</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#explore">Explore Temple</a></li>
+                    <li><a href="#plan">Plan Visit</a></li>
+                    <li><a href="#temples">Nearby Temples</a></li>
+                    <li><a href="#shop">Shop Bazaar</a></li>
+                    <li><a href="#">Download App</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="#">Book Darshan</a></li>
+                    <li><a href="#">Live Streaming</a></li>
+                    <li><a href="#">Seva Booking</a></li>
+                    <li><a href="#">Prasadam Delivery</a></li>
+                    <li><a href="#">Virtual Tour</a></li>
+                    <li><a href="#">Accommodation</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Connect</h3>
+                <ul>
+                    <li><a href="#">📧 support@tirumaladigital.com</a></li>
+                    <li><a href="#">📱 +91-877-BALAJI</a></li>
+                    <li><a href="#">🌐 Global Chapters</a></li>
+                    <li><a href="#">💬 Devotee Forum</a></li>
+                    <li><a href="#">📸 Share Story</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Tirumala Digital Experience | Powered by AEITY Systems | All Rights Reserved</p>
+            <p style="margin-top: 10px; color: rgba(255,255,255,0.6);">🙏 Where Divinity Meets Design. Where Every Step is a Blessing.</p>
+        </div>
+    </footer>
+
+    <!-- Sticky Footer CTAs -->
+    <div class="sticky-footer">
+        <button class="sticky-btn">📍 Temple Map</button>
+        <button class="sticky-btn">🛕 Book Darshan</button>
+        <button class="sticky-btn">📱 Live Darshan</button>
+        <button class="sticky-btn">🛍️ Shop Bazaar</button>
+        <button class="sticky-btn">🙏 Join Seva</button>
+    </div>
+
+    <script>
+        // Scroll Animation Observer
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Dynamic greeting based on time
+        const hour = new Date().getHours();
+        let greeting = '🙏 Om Namo Venkatesaya';
+        if (hour < 12) greeting = '🌅 Suprabhata Seva';
+        else if (hour < 17) greeting = '☀️ Divine Afternoon';
+        else greeting = '🌙 Ekanta Seva Time';
+
+        console.log(greeting + ' | Welcome to Tirumala Digital Experience');
+    </script>
+</body>
+</html>
+        
